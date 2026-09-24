@@ -1,5 +1,6 @@
 #+title: AI in Education
-#+SUBTITLE: 教育領域相關AI論文研究
+#+AUTHOR: 顏永進
+#+SUBTITLE: 教育領域相關AI論文研究 / 顏永進
 #+OPTIONS: toc:2 num:t
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/letranger/css@main/muse.css" />
 #+HTML_HEAD_EXTRA: <script src="https://cdn.jsdelivr.net/gh/letranger/css@main/copy_code.js"></script>
