@@ -7,6 +7,7 @@
 #+LINK: https://www.tojned.net/journals/tojdel/articles/v03i01/v03i01-04.pdf
 #+DATE: 2026-07-23
 #+ABSTRACT: 翻轉教室紅了十幾年，但這篇 2015 年的回顧老實承認了一件事：我們把它的「好處」講得頭頭是道，對它到底有沒有效卻幾乎拿不出證據。標題後半那句「what we don't」，其實才是重點。
+#+INCLUDE: ../../analytics.org
 #+begin_export html
 <a href="https://hits.sh/letranger.github.io/aiedu/papers_src/flipping_the_classroom_what_we_know_and.html/"><img align="right" alt="Hits" src="https://hits.sh/letranger.github.io/aiedu/papers_src/flipping_the_classroom_what_we_know_and.html.svg"/></a>
 #+end_export

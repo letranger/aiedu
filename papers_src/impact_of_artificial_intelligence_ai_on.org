@@ -7,6 +7,7 @@
 #+LINK: https://hrdc.gujaratuniversity.ac.in/Publication/article?id=4896
 #+DATE: 2026-07-23
 #+ABSTRACT: 這篇來自印度的論文，讀起來幾乎像一封寫給 AI 的情書：個人化學習、無障礙教育、自動評量，每一項都講得閃閃發亮。但也正因為它太樂觀，反而很適合拿來練一件事——分辨哪些是真的能落地，哪些只是投影片上的願景。
+#+INCLUDE: ../../analytics.org
 #+begin_export html
 <a href="https://hits.sh/letranger.github.io/aiedu/papers_src/impact_of_artificial_intelligence_ai_on.html/"><img align="right" alt="Hits" src="https://hits.sh/letranger.github.io/aiedu/papers_src/impact_of_artificial_intelligence_ai_on.html.svg"/></a>
 #+end_export

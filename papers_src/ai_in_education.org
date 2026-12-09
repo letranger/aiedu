@@ -6,6 +6,7 @@
 #+DATE: 2026-07-23
 #+LINK: https://doi.org/10.4018/JCIT.2021010101
 #+ABSTRACT: 這篇回顧把 2010–2019 的 23 篇論文攤開來看，做了一件很多討論懶得做的事：把「機會」「好處」「挑戰」分成三堆分別數，還特別用 TOE 框架去問「為什麼 AI 在教育裡這麼難落地」。結論有點刺耳但誠實：問題常常出在人，不在技術。
+#+INCLUDE: ../../analytics.org
 #+begin_export html
 <a href="https://hits.sh/letranger.github.io/aiedu/papers_src/ai_in_education.html/"><img align="right" alt="Hits" src="https://hits.sh/letranger.github.io/aiedu/papers_src/ai_in_education.html.svg"/></a>
 #+end_export
